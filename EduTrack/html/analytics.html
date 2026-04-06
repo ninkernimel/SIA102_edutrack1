@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTrack - Analytics</title>
+    <!-- CSS DN flowbite -->
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- Navbar -->
+    <nav class="bg-blue-600 px-6 py-3 text-white flex justify-between items-center shadow">
+
+        <!-- Left Side -->
+        <a href="index.html" class="flex items-center gap-3 hover:opacity-90 transition">
+            <img src="../images/grad_hat.webp" alt="Logo" class="h-9 w-9 rounded-full">
+            <span class="text-xl font-bold">EduTrack</span>
+        </a>
+
+        <!-- Right Side -->
+        <div class="flex items-center gap-5">
+
+            <!-- Search -->
+            <div class="relative hidden md:block">
+                <span class="absolute inset-y-0 left-3 flex items-center text-gray-400">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </span>
+                <input type="text" placeholder="Search..."
+                    class="pl-10 pr-3 py-1.5 rounded-md text-sm text-gray-700 w-64 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-400">
+            </div>
+
+            <!-- Notification -->
+            <div class="relative cursor-pointer">
+                <i class="fa-solid fa-bell text-lg hover:text-yellow-300 transition"></i>
+                <span class="absolute top-0 right-0 h-2 w-2 bg-red-500 rounded-full ring-2 ring-white"></span>
+            </div>
+
+            <!-- Profile -->
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-user-circle text-2xl"></i>
+                <span class="text-sm font-medium">Mel Jansen</span>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <div class="p-6">
+        <h2 class="text-2xl font-semibold mb-4">Performance Insights</h2>
+
+        <!-- Insight Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="bg-white p-4 rounded shadow text-gray-500">
+                <h3>Weak Subject</h3>
+                <p class="text-red-600">Programming</p>
+            </div>
+
+            <div class="bg-white p-4 rounded shadow text-gray-500">
+                <h3>Strong Subject</h3>
+                <p class="text-green-600">Arts and Ethics</p>
+            </div>
+
+            <div class="bg-white p-4 rounded shadow text-gray-500">
+                <h3>Recommendation</h3>
+                <p class="text-blue-600">Practice programming for 1 hour daily to improve programming skills.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="mt-6 bg-white p-6 rounded-sm shadow">
+        <h3 class="text-lg font-semibold mb-4">Grade Distribution</h3>
+        <canvas id="gradePieChart" class="max-w-xs mx-auto"></canvas>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const ctx = document.getElementById('gradePieChart').getContext('2d');
+
+            new Chart(ctx, {
+                type: 'doughnut', // better for summary
+                data: {
+                    labels: ['Weak Subjects', 'Excellent Subjects', 'Attendance'],
+                    datasets: [{
+                        data: [
+                            1,   // Weak (Programming = 88)
+                            3,   // Excellent (94, 94, 93)
+                            95   // Attendance %
+                        ],
+                        backgroundColor: [
+                            '#ef4444', // red
+                            '#22c55e', // green
+                            '#3b82f6'  // blue
+                        ]
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    cutout: '60%', // donut look
+                    plugins: {
+                        legend: {
+                            position: 'bottom'
+                        }
+                    }
+                }
+            });
+
+        });
+    </script>
+
+    <!-- JavaScript CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+    <!-- Font Awesome CDN-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</body>
+
+</html>

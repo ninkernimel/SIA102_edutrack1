@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTrack - Upload Grades</title>
+    <!-- CSS DN flowbite -->
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- Navbar -->
+    <nav class="bg-purple-600 px-6 py-3 text-white flex justify-between items-center shadow">
+
+        <!-- Left Side -->
+        <a href="#" data-drawer-target="sidebar-menu" data-drawer-toggle="sidebar-menu"
+            class="flex items-center gap-3 cursor-pointer">
+            <img src="../images/grad_hat.webp" alt="Logo" class="h-9 w-9 rounded-full">
+            <span class="text-xl font-bold text-white">EduTrack</span>
+        </a>
+
+        <!-- Right Side -->
+        <div class="flex items-center gap-5">
+
+            <!-- Search -->
+            <div class="relative hidden md:block">
+                <span class="absolute inset-y-0 left-3 flex items-center text-gray-400">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </span>
+                <input type="text" placeholder="Search..."
+                    class="pl-10 pr-3 py-1.5 rounded-md text-sm text-gray-700 w-64 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-400">
+            </div>
+
+            <!-- Notification -->
+            <div class="relative cursor-pointer">
+                <i class="fa-solid fa-bell text-lg hover:text-yellow-300 transition"></i>
+                <span class="absolute top-0 right-0 h-2 w-2 bg-red-500 rounded-full ring-2 ring-white"></span>
+            </div>
+
+            <!-- Profile -->
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-user-circle text-2xl"></i>
+                <span class="text-sm font-medium">Mr. Alarcon</span>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Sidebar -->
+    <div id="sidebar-menu"
+        class="fixed top-0 left-0 z-40 w-64 h-screen p-4 overflow-y-auto transition-transform -translate-x-full bg-white">
+
+        <!-- Header -->
+        <div class="flex items-center justify-between mb-6">
+            <h2 class="text-lg font-semibold text-gray-700">Menu</h2>
+            <button type="button" data-drawer-hide="sidebar-menu" class="text-gray-400 hover:text-gray-900">
+                ✕
+            </button>
+        </div>
+
+        <!-- Menu Items -->
+        <ul class="space-y-3">
+
+            <!-- Dashboard -->
+            <li>
+                <a href="teacher.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-blue-100 text-gray-700">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <!-- Logout -->
+            <li>
+                <a href="login.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-red-100 text-red-600">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>Logout</span>
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <div class="bg-white shadow rounded mx-4 mt-6 p-4">
+
+        <!-- Header -->
+        <div class="flex justify-between items-center mb-4">
+            <h2 class="text-lg font-semibold text-black-700">Manage Student's Grades</h2>
+            <span class="text-sm text-gray-500">Today</span>
+        </div>
+
+        <!-- Form -->
+        <div class="bg-white p-4 rounded shadow mb-6">
+            <h3 class="font-bold mb-2">Add Grade</h3>
+            <input type="text" placeholder="Last Name" class="border p-2 w-full mb-2 text-gray-400">
+            <input type="text" placeholder="First Name" class="border p-2 w-full mb-2 text-gray-400">
+            <input type="text" placeholder="Middle Initial" class="border p-2 w-full mb-2 text-gray-400">
+            <input type="text" placeholder="Yr Level & Section" class="border p-2 w-full mb-2 text-gray-400">
+            <input type="number" placeholder="Grade" class="border p-2 w-full mb-2 text-gray-400">
+            <button class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded">Submit</button>
+        </div>
+
+        <!-- Table -->
+        <div class="overflow-x-auto">
+            <table class="w-full text-sm text-left text-gray-600">
+                <thead class="text-xs text-gray-700 uppercase bg-gray-100">
+                    <tr>
+                        <th class="px-4 py-2">Last Name</th>
+                        <th class="px-4 py-2">First Name</th>
+                        <th class="px-4 py-2">Middle Initial</th>
+                        <th class="px-4 py-2">Yr & Section</th>
+                        <th class="px-4 py-2">Grade</th>
+                    </tr>
+                </thead>
+
+                <tbody class="divide-y">
+
+                    <!-- Row 1 -->
+                    <tr class="hover:bg-gray-50">
+                        <td class="px-4 py-2 font-medium">Baybayon</td>
+                        <td class="px-4 py-2 font-medium">Venus Rodgelyn</td>
+                        <td class="px-4 py-2 font-medium">C.</td>
+                        <td class="px-4 py-2">BSIT 3-B</td>
+                        <td class="px-4 py-2">92</td>
+                    </tr>
+
+                    <!-- Row 2 -->
+                    <tr class="hover:bg-gray-50">
+                        <td class="px-4 py-2 font-medium">Fabila</td>
+                        <td class="px-4 py-2 font-medium">Ian Jude</td>
+                        <td class="px-4 py-2 font-medium">C.</td>
+                        <td class="px-4 py-2">BSIT 3-B</td>
+                        <td class="px-4 py-2">93</td>
+                    </tr>
+
+                    <!-- Row 3 -->
+                    <tr class="hover:bg-gray-50">
+                        <td class="px-4 py-2 font-medium">Obani</td>
+                        <td class="px-4 py-2 font-medium">Mel Jansen</td>
+                        <td class="px-4 py-2 font-medium">E.</td>
+                        <td class="px-4 py-2">BSIT 3-B</td>
+                        <td class="px-4 py-2">91</td>
+                    </tr>
+
+                    <!-- Row 4 -->
+                    <tr class="hover:bg-gray-50">
+                        <td class="px-4 py-2 font-medium">Rumbines</td>
+                        <td class="px-4 py-2 font-medium">Rachel</td>
+                        <td class="px-4 py-2 font-medium">M.</td>
+                        <td class="px-4 py-2">BSIT 3-B</td>
+                        <td class="px-4 py-2">90</td>
+                    </tr>
+
+                    <!-- Row 5 -->
+                    <tr class="hover:bg-gray-50">
+                        <td class="px-4 py-2 font-medium">Salmorin</td>
+                        <td class="px-4 py-2 font-medium">Paul Kirby</td>
+                        <td class="px-4 py-2 font-medium">O.</td>
+                        <td class="px-4 py-2">BSIT 3-B</td>
+                        <td class="px-4 py-2">89</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+          <!-- JavaScript CDN -->
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+            integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+            crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+        <!-- Font Awesome CDN-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</body>
+
+</html>

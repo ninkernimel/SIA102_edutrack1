@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTrack - Parent Interface</title>
+    <!-- CSS DN flowbite -->
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- Navbar -->
+    <nav class="bg-pink-600 px-6 py-3 text-white flex justify-between items-center shadow">
+
+        <!-- Left Side -->
+        <a href="#" data-drawer-target="sidebar-menu" data-drawer-toggle="sidebar-menu"
+            class="flex items-center gap-3 cursor-pointer">
+            <img src="../images/grad_hat.webp" alt="Logo" class="h-9 w-9 rounded-full">
+            <span class="text-xl font-bold text-white">EduTrack</span>
+        </a>
+
+        <!-- Right Side -->
+        <div class="flex items-center gap-5">
+
+            <!-- Search -->
+            <div class="relative hidden md:block">
+                <span class="absolute inset-y-0 left-3 flex items-center text-gray-400">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </span>
+                <input type="text" placeholder="Search..."
+                    class="pl-10 pr-3 py-1.5 rounded-md text-sm text-gray-700 w-64 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-pink-400">
+            </div>
+
+            <!-- Notification -->
+            <div class="relative cursor-pointer">
+                <i class="fa-solid fa-bell text-lg hover:text-yellow-300 transition"></i>
+                <span class="absolute top-0 right-0 h-2 w-2 bg-red-500 rounded-full ring-2 ring-white"></span>
+            </div>
+
+            <!-- Profile -->
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-user-circle text-2xl"></i>
+                <span class="text-sm font-medium">Mrs. Obani</span>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Sidebar -->
+    <div id="sidebar-menu"
+        class="fixed top-0 left-0 z-40 w-64 h-screen p-4 overflow-y-auto transition-transform -translate-x-full bg-white">
+
+        <!-- Header -->
+        <div class="flex items-center justify-between mb-6">
+            <h2 class="text-lg font-semibold text-gray-700">Menu</h2>
+            <button type="button" data-drawer-hide="sidebar-menu" class="text-gray-400 hover:text-gray-900">
+                ✕
+            </button>
+        </div>
+
+        <!-- Menu Items -->
+        <ul class="space-y-3">
+
+            <!-- Dashboard -->
+            <li>
+                <a href="parent.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-blue-100 text-gray-700">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <!-- Logout -->
+            <li>
+                <a href="login.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-red-100 text-red-600">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>Logout</span>
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <div class="p-6">
+
+        <h2 class="text-2xl font-semibold mb-4">Child Performance</h2>
+
+        <!-- Notification -->
+        <div class="bg-red-100 text-red-700 p-4 rounded mb-4">
+            ⚠ Low performance in Programming detected
+        </div>
+
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+
+        <div class="bg-white p-4 rounded shadow ml-4">
+            <h3 class="text-gray-500">Attendance Rate</h3>
+            <p class="text-2xl font-semibold text-green-600">95%</p>
+            <p class="text-sm text-gray-600">1 absence(s) within this week</p>
+            <a class="mt-6 inline-block bg-indigo-500 text-white px-2 py-2 rounded hover:bg-indigo-600">
+                View Attendances
+            </a>
+        </div>
+
+        <div class="bg-white p-4 rounded shadow">
+            <h3 class="text-gray-500">Activities to Do</h3>
+            <p class="text-2xl font-semibold text-yellow-600">3</p>
+            <p class="text-sm text-gray-600">Due this week</p>
+            <a class="mt-6 inline-block bg-indigo-500 text-white px-2 py-2 rounded hover:bg-indigo-600">
+                View Activities
+            </a>
+        </div>
+
+        <div class="bg-white p-4 rounded shadow mr-4">
+            <h3 class="text-gray-500">Teacher’s Messages</h3>
+            <p class="text-2xl font-semibold text-blue-600">1</p>
+            <p class="text-sm text-gray-600">Unread message from Mrs. Laudato</p>
+            <a class="mt-6 inline-block bg-indigo-500 text-white px-2 py-2 rounded hover:bg-indigo-600">
+                View Messages
+            </a>
+        </div>
+
+    </div>
+
+    <!-- JavaScript CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+    <!-- Font Awesome CDN-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</body>
+
+</html>
